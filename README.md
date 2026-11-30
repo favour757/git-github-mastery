@@ -6,3 +6,5 @@ This project demonstrates branching, merging, conflict resolution, and pull requ
 Run python3 app.py to start the service.
 ## Running the App
 Run python3 app.py to start the service.
+## Running the App
+Run python3 app.py to start the service.
