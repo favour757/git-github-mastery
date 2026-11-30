@@ -1,0 +1,6 @@
+{
+  "app_name": "DevOpsAuthService",
+  "version": "1.0.0",
+  "environment": "staging",
+  "theme": "dark"
+}
